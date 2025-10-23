@@ -59,7 +59,7 @@ mutate_array_dict(PyObject *self, PyObject *args)
         Py_XDECREF(test_key);
         Py_XDECREF(test_value);
         Py_DECREF(dict);
-        Py_DECREF(array_type);P
+        Py_DECREF(array_type);
         return NULL;
     }
     
